@@ -24,7 +24,7 @@
 - ½ teaspoon baking soda
 - ½ teaspoon fine salt
 - ¼ teaspoon ground cinnamon
-- 2 large eggs
+- 3 large eggs
 - 3 tablespoons unsalted butter, melted and slightly cooled
 - Extra butter for the skillet
 
