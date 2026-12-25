@@ -1,4 +1,4 @@
-# Cornbread Pancakes with Maple-Allspice Bacon, Roasted Plantains & Vanilla Whipped Cream
+# Cornbread Pancakes with Jerk Bacon
 
 **Serves 4 · Makes about 12 pancakes · 45 minutes**
 
@@ -10,7 +10,7 @@
 - 1 tablespoon pure maple syrup
 - ⅛ teaspoon ground allspice
 - ¼ teaspoon freshly cracked black pepper
-- Pinch of cayenne (optional)
+- A bit of scotch bonnet pepper sauce that your brother in law gave you a while ago
 
 ### Cornbread pancakes
 
