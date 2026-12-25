@@ -1,5 +1,7 @@
 # Cornbread Pancakes with Jerk Bacon
 
+![Golden cornbread pancakes with butter, a roasted plantain and strips of jerk bacon](images/cornbread-pancakes.jpg)
+
 **Serves 4 · Makes about 12 pancakes · 45 minutes**
 
 ## Ingredients
