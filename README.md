@@ -30,7 +30,7 @@
 
 ### Grilled plantains
 
-- 2 large ripe plantains, preferably yellow with plenty of black spots
+- 4 large ripe plantains, preferably yellow with plenty of black spots
 - 1–2 tablespoons simple syrup (optional)
 
 ### To serve
@@ -47,4 +47,4 @@
 6. **Glaze the bacon.** As soon as the bacon is nearly crisp, brush it lightly with the glaze. Bake for another 2–3 minutes, watching closely so the maple syrup doesn’t burn. Transfer the bacon to a wire rack and immediately sprinkle the remaining ¼ teaspoon of allspice evenly over the strips while the glaze is still sticky. Let cool slightly, then chop into bite-sized pieces.
 7. **Finish the batter.** Whisk the eggs and melted butter into the cornmeal mixture. Gently fold in the dry ingredients just until no dry flour remains. A few lumps are fine. If the batter is too thick to pour, stir in an extra tablespoon of buttermilk.
 8. **Cook the pancakes.** Heat a lightly oiled skillet or griddle over medium heat. Pour ¼ cup of batter per pancake. Cook for 2–3 minutes, until bubbles break on the surface and the edges look set. Flip and cook for 1–2 minutes more, until golden and cooked through. Repeat with the remaining batter.
-9. **Serve.** Divide the pancakes among four plates. Serve each stack with half a warm grilled plantain and a dollop of cold vanilla whipped cream. Scatter the bacon over each stack just before serving so it stays crisp.
+9. **Serve.** Divide the pancakes among four plates. Serve each stack with one whole warm grilled plantain and a dollop of cold vanilla whipped cream. Scatter the bacon over each stack just before serving so it stays crisp.
