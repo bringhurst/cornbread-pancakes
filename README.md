@@ -1,4 +1,4 @@
-# Cornbread Pancakes with Jerk Bacon
+# Cornbread Pancakes with (sorta-)Jerk Bacon
 
 ![Golden cornbread pancakes with butter, a grilled plantain and strips of jerk bacon](images/cornbread-pancakes.jpg)
 
