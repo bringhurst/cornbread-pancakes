@@ -2,7 +2,7 @@
 
 ![Golden cornbread pancakes with butter, a grilled plantain and strips of jerk bacon](images/cornbread-pancakes.jpg)
 
-**Serves 4 · Makes about 9 large or 12 smaller pancakes · 45 minutes**
+**Serves 4 · Makes 12 pancakes · 45 minutes**
 
 ## Ingredients
 
@@ -46,5 +46,5 @@
 5. **Peel and finish grilling.** Gently lift the skins with tongs. **The skins should fall right off.** If they resist, grill the plantains a little longer with the skins on, then try again. Return the peeled plantains to the grill and turn them occasionally until browned in spots and soft all the way through. Transfer to a plate and taste a small piece. If the plantains need more sweetness, drizzle them with just enough simple syrup to coat them lightly.
 6. **Glaze the bacon.** As soon as the bacon is nearly crisp, brush it lightly with the glaze. Bake for another 2–3 minutes, watching closely so the maple syrup doesn’t burn. Remove the pan from the oven and immediately sprinkle the remaining ¼ teaspoon of allspice evenly over the strips while the glaze is still sticky. Let the bacon cool slightly on the pan.
 7. **Finish the batter.** Whisk the eggs and melted butter into the cornmeal mixture. Gently fold in the dry ingredients just until no dry flour remains. A few lumps are fine. If the batter is too thick to pour, stir in an extra tablespoon of buttermilk.
-8. **Cook the pancakes.** Heat a skillet or griddle over medium heat. Before each batch, melt a small pat of butter and swirl to coat the pan. Use a blue 2¾-ounce ice cream scoop to portion about ⅓ cup of batter per pancake. For smaller pancakes, use ¼ cup each. Cook for 2–3 minutes, until bubbles break on the surface and the edges look set. Flip and cook for 1–2 minutes more, until golden and cooked through. Repeat with the remaining batter.
-9. **Serve.** Divide the pancakes among four plates. If you like, top each stack with a pat of butter and a drizzle of maple syrup. Place one whole warm grilled plantain alongside each stack. Divide the bacon among the plates, leaving the strips whole. Serve with a dollop of chilled vanilla whipped cream, if desired.
+8. **Cook the pancakes.** Heat a skillet or griddle over medium heat. Before each batch, melt a small pat of butter and swirl to coat the pan. Use a blue 2¾-ounce ice cream scoop to portion the batter, one scoop per pancake. Cook for 2–3 minutes, until bubbles break on the surface and the edges look set. Flip and cook for 1–2 minutes more, until golden and cooked through. Repeat with the remaining batter.
+9. **Serve.** Stack three pancakes on each of four plates. If you like, top each stack with a pat of butter and a drizzle of maple syrup. Place one whole warm grilled plantain alongside each stack. Divide the bacon among the plates, leaving the strips whole. Serve with a dollop of chilled vanilla whipped cream, if desired.
